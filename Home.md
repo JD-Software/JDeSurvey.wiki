@@ -15,3 +15,9 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 ## Developer information
 
 [Issue Tracking](Issue Tracking)
+
+## Communication
+
+[Contact Information](Contact Information) 
+
+## [License](License)
