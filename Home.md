@@ -6,13 +6,13 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 
 ##[Features](Features)
 
-## Help
-[Instructional videos](Instructional videos)
 
-[FAQs](FAQs)
+## [Instructional videos](Instructional videos)
+
+## [FAQs](FAQs)
 
 ## [Developer information](Developer Information)
 
-## Communication](Communication)
+## [Communication](Communication)
 
 ## [License](License)
