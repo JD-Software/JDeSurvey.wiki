@@ -6,7 +6,7 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 
 ##[Features](Features)
 
-## Demo Download and Installation
+## [Demo Download and Installation](Demo Download and Installation)
 
 ## [Instructional videos](Instructional videos)
 
