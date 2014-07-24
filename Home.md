@@ -1,8 +1,7 @@
-# Home Page
 ## Developer information
 [Installation from source code with eclipse](xxxx)
 
-
+## Features
 [Features](xxx)
 
 ## Help
