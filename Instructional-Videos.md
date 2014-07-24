@@ -1,4 +1,4 @@
-See all of our videos for JD eSurvey at (http://jdsoft.com/jdesurvey/)
+See all of our videos for JD eSurvey here: http://www.jdsoft.com/jdesurvey/
 
 ### Creating and Publishing Surveys
 
