@@ -8,10 +8,10 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 [Features](Features)
 
 ## Help
-[FAQs](xxxx)
+[Instructional videos](Instructional videos)
 
-[Instructional videos](xxxx)
+[FAQs](FAQs)
 
 ## Developer information
 
-[Issue Tracking](xxxxx)
+[Issue Tracking](Issue Tracking)
