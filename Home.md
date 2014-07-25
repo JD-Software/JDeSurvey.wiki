@@ -10,7 +10,7 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 
 ## [Demo Download and Installation](Demo Download and Installation)
 
-## [Instructional videos](Instructional videos)
+## [Video Tutorials](Video Tutorials)
 
 ## [FAQs](FAQs)
 
