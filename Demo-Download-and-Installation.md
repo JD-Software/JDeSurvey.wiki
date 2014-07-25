@@ -1,6 +1,6 @@
 Try out [JD eSurvey today](http://www.jdsoft.com/downloads)! Just go to our [site](http://www.jdsoft.com/jdesurvey) and download the JDeSurvey-1.0.0.zip file. Then, follow the instructions in this short video tutorial.
 
-For this demonstration you will need the following software installed on a Windows operating system:
+For this demonstration you will need the following free and open-source software installed on a Windows operating system:
 
 * MySQL
 * Tomcat version 7.0.x
