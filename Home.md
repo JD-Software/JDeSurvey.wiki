@@ -8,7 +8,7 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 
 ##[Features](Features)
 
-## [Demo Download and Installation](Demo Download and Installation)
+## [Download and Installation](Demo Download and Installation)
 
 ## [Video Tutorials](Video Tutorials)
 
