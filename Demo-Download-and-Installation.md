@@ -1,4 +1,4 @@
-Try out our [demo version today](http://www.jdsoft.com/jdesurvey)! Just go to our [site](http://www.jdsoft.com/jdesurvey) and download the JDeSurvey-1.0.0.zip file. Then, follow the instructions in this short video tutorial.
+Try out [JD eSurvey today](http://www.jdsoft.com/downloads)! Just go to our [site](http://www.jdsoft.com/jdesurvey) and download the JDeSurvey-1.0.0.zip file. Then, follow the instructions in this short video tutorial.
 
 For this demonstration you will need the following software installed on a Windows operating system:
 
