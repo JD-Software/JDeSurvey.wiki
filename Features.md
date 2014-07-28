@@ -9,7 +9,7 @@ JD eSurvey presents an extremely intuitive and user-friendly interface offering 
 
 #### Simplistic Approach to Creating Surveys
 
-Creating surveys shouldn’t be a chore. JD eSurvey eliminates the tedious work required to producing great looking surveys. From creating a survey page to using advanced features you will know how to operate and navigate JD eSurvey in no time.
+Creating surveys shouldn’t be a chore. JD eSurvey eliminates the tedious work required to produced great looking surveys. From creating a survey page to using advanced features you will know how to operate and navigate JD eSurvey in no time.
 
 * Choose from a wide variety of question types depending on the question being asked.
 * The tip box field provides a way of giving additional information on how to answer questions.
