@@ -16,6 +16,6 @@ Both easy and customizable, our interface eliminates the time-wasting confusion 
 
 #### [Developer information](Developer Information)
 
-#### [Communication](Communication)
+#### [Support](Support)
 
 #### [License](License)
