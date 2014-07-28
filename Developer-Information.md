@@ -1,6 +1,6 @@
 ## Building from source
 
-The easiest way to clone the project and build ut from the source code is using the e-git plugin for Eclipse with Eclipse EE.  If you don't already have it you can download Eclipse EE from (https://www.eclipse.org/downloads) and the plugin from the Eclipse Marketplace. Once the plugin is installed show the Git Repositories view by selecting ```Windows->Show View->Other->Git Repositories```.  Then from the Git Repositories view select Clone Git Repository and enter the URI for this repository located to the left and follow the prompts to clone the source code.
+The easiest way to clone the project and build ut from the source code is using the e-git plugin for Eclipse with Eclipse EE.  If you don't already have it you can download Eclipse EE from (https://www.eclipse.org/downloads) and the plugin from the Eclipse Marketplace. Once the plugin is installed show the Git Repositories view by selecting ```Windows->Show View->Other->Git Repositories```.  Then from the Git Repositories view select Clone Git Repository and enter the URI for this repository and follow the prompts to clone the source code.
 
 Once the you've cloned the repository select ```File->Import->Maven->Existing Maven Projects``` and click next. Then select the location of the cloned repository and click finish to import the project into eclipse.
 
