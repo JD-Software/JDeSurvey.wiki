@@ -1,4 +1,4 @@
-## Building from source
+## Building from Source Code
 
 The easiest way to clone the project and build ut from the source code is using the e-git plugin for Eclipse with Eclipse EE.  If you don't already have it you can download Eclipse EE from (https://www.eclipse.org/downloads) and the plugin from the Eclipse Marketplace. Once the plugin is installed show the Git Repositories view by selecting ```Windows->Show View->Other->Git Repositories```.  Then from the Git Repositories view select Clone Git Repository and enter the URI for this repository and follow the prompts to clone the source code.
 
