@@ -8,7 +8,7 @@ Now that the project is in eclipse open up a command line window and navigate to
 
 You will then need to copy the ```JDESURVEY``` directory from the repository to the root of the file system and edit the ```../JDESURVEY/Config/configurations.properties``` file for your database connection, base URL, and email settings.
 
-The last step to get the application running is to create a new database on your database server and run the one of the database scripts provide in the repository directory ```PopulateScripts```.  This will depend on the database you are using but for an example if you are using MySQL you would run the JDSurvey_InitialPopulation.sql file.  This script establishes one administrator user account with the user name ```admin``` and password ```P@ssword1``` for security reasons you should immediately create a new  administrative account and delete this one.
+The last step to get the application running is to create a new database on your database server and run one of the database scripts provide in the repository directory ```PopulateScripts```.  This will depend on the database you are using, but for example if you are using MySQL you would run the JDSurvey_InitialPopulation.sql file.  This script establishes one administrator user account with the user name ```admin``` and password ```P@ssword1``` for security reasons you should immediately create a new  administrative account and delete this one.
 
 ## Bug Reporting
 
