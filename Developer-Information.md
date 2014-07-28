@@ -4,7 +4,7 @@ The easiest way to clone the project and build ut from the source code is using 
 
 Once the you've cloned the repository select ```File->Import->Maven->Existing Maven Projects``` and click next. Then select the location of the cloned repository and click finish to import the project into eclipse.
 
-Now that the project is in eclipse open up a command line window and navigate to the directory ```JDeSurvey-all``` and run maven clean and then run maven install.
+Now that the project is in eclipse open up a command line window and navigate to the directory ```../JDeSurvey/JDeSurvey-all``` and run maven clean and then run maven install.
 
 You will then need to copy the ```JDESURVEY``` directory from the repository to the root of the file system and edit the ```JDESURVEY->Config->configurations.properties``` file for your database connection, base URL, and email settings.
 
