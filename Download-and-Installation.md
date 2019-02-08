@@ -1,4 +1,4 @@
-To try out JD eSurvey today just go to our [the JD eSurvey site](http://www.jdsoft.com/jd-esurvey.html) and download the JDeSurvey-1.0.0.zip file. Then, follow the instructions in this short video tutorial.
+To try out JD eSurvey today just go to our [the JD eSurvey site](https://www.jdsoft.com/jd-esurvey.html) and download the JDeSurvey-1.0.0.zip file (https://github.com/JD-Software/JDeSurvey/releases). Then, follow the instructions in this short video tutorial.
 
 For this demonstration you will need the following free and open-source software installed on a Windows operating system:
 
